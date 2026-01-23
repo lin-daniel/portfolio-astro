@@ -7,6 +7,8 @@ This content will be displayed at the top of the index page.
 You can leave this empty if you don’t want to show any content.
 -->
 
+Mission-driven data analyst experienced in leveraging data pipelines in Fortune 500, local government, and nonprofit organizations. Proficient in developing accurate, reliable dashboards to benchmark and forecast KPIs, specializing in extracting customer behavior from big data using Google Cloud, SQL, Excel, and Python.
+
 A static blog theme based on [Astro](https://astro.build), designed for clarity and focus.
 
 With a deliberately minimal design, this layout ensures your content takes center stage. It's built for flexibility, offering customization options that honor its clean and elegant aesthetic.
